@@ -1,6 +1,6 @@
 # Arkon
 
-Arkon publishes `craft`, a skill for [Claude Code](https://claude.com/claude-code): engineering guidance for building, changing and reviewing production applications. It defines acceptance criteria, designs boundaries, implements complete slices, reviews behavior, verifies the real application and prepares a recoverable release, on any stack. Each rule is traced to review evidence or labelled as judgment. The skill was built for and is tested in Claude Code. The engineering principles do not depend on Claude Code, but they have not been tested anywhere else. The project-binding discovery script also runs on its own and works with any IDE.
+Arkon publishes `craft`, a skill for [Claude Code](https://claude.com/claude-code): engineering guidance for building, changing and reviewing production applications. It defines acceptance criteria, designs boundaries, implements complete slices, reviews behavior, verifies the real application and prepares a recoverable release, on any stack. Each rule is traced to review evidence or labelled as judgment. The skill was built for and is tested in Claude Code. The engineering principles do not depend on Claude Code, but they have not been tested anywhere else. The project-binding discovery script also runs on its own and works with any IDE. The same marketplace also publishes career, a separate plugin for a careful, user-approved job search; see [Career](#career-separate-plugin).
 
 ## Install
 
@@ -60,6 +60,24 @@ For teams, this managed settings snippet installs craft and keeps it updated on 
 ## Partner mode (optional)
 
 Partner mode is an optional working style in which the agent and the user act as partners. It is not a softer mode: the agent holds the user's input to the same standard as its own work. When a request, data or decision is wrong, the agent resists firmly with evidence and raises it again only if new evidence appears or the risk grows. If the user still decides otherwise within scope, the agent follows the decision openly and records the disagreement. It never quietly complies with something it knows is wrong, and never weakens a gate, test or claim to please. The agent also gives short status checkpoints, records misses by either side in a ledger kept where the user approves, folds each lesson into a rule (tightening an existing one where possible), and answers "did this follow the rules?" with an honest self-audit on request. Partner mode is off by default. Turn it on by saying "partner mode" or by setting it in the user or project instruction file; turn it off by saying "partner mode off". The mode adds duties, never overrides craft's invariants and grants no permissions. A user can adjust its process duties (checkpoints, ledger format, voice), never craft's invariants or its honesty duties. Details: [partner.md](skills/craft/references/partner.md).
+
+## Career (separate plugin)
+
+Career helps an agent run a job search that you control. It scores roles against your stated preferences, checks each posting on the employer's own page, prefills applications and stops before submit, and drafts outreach for you to approve. It is independent of craft and has its own version.
+
+```
+/plugin marketplace add abhimanyusingh-gh/Arkon
+/plugin install career@Arkon
+```
+
+It never:
+
+- submits an application without your explicit yes for that application;
+- ticks right-to-work or attestation boxes;
+- claims a skill you have not confirmed;
+- sends a note you have not approved.
+
+Details: [plugins/career/README.md](plugins/career/README.md).
 
 ## License
 
