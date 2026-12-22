@@ -27,6 +27,7 @@ The skill's entry point is [`SKILL.md`](../skills/craft/SKILL.md): working invar
 | [`delivery.md`](../skills/craft/references/delivery.md) | deployed compatibility, release readiness, rollout, recovery, and post-deploy verification |
 | [`performance.md`](../skills/craft/references/performance.md) | measurement against a stated target, bounded and planned queries, explicit budgets, and scope-complete cache keys |
 | [`agent-collaboration.md`](../skills/craft/references/agent-collaboration.md) | when an agent asks versus proceeds, reviewing agent-authored diffs, and instruction-file boundaries |
+| [`partner.md`](../skills/craft/references/partner.md) | opt-in partner mode: pushback with evidence, status-first checkpoints, a mistake ledger kept where the user approves, folding lessons into existing rules, and an honest self-audit |
 | [`orchestration.md`](../skills/craft/references/orchestration.md) | orchestrator-only delegation with flat agents, shared-state ownership, isolation, model-tier choice, verification of returned work, the external-write approval, and resumable handoffs |
 | [`project-binding.md`](../skills/craft/references/project-binding.md) | discovering the project's build, data, convention and environment bindings with confidence levels, confirming a target before config writes, and treating bindings as evidence |
 | [`history.md`](../skills/craft/references/history.md) | attributable history discovery, inspecting base/fix evidence, separating repeated patches from incidents, and calibrating proposed rules |

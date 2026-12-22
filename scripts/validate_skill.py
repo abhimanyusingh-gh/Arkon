@@ -11,8 +11,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills/craft"
 REFERENCES = SKILL / "references"
-LINE_CAPS = {"verification.md": 110, "review.md": 70, "security.md": 75, "testing.md": 200}
-RULE_ID_SOURCES = ("verification.md", "review.md")
+LINE_CAPS = {"verification.md": 110, "review.md": 70, "security.md": 75, "testing.md": 200, "partner.md": 80}
+RULE_ID_SOURCES = ("verification.md", "review.md", "partner.md")
 STACKS = "stacks"
 STACK_LINE_CAP = 70
 STACK_README_LINE_CAP = 60

@@ -298,6 +298,13 @@ Rule rows are operating experience from the maintainer's own repositories, ident
 |---|---|---|---|---|
 | OBS-MEASURE-FIRST, OBS-ONE-COMPONENT, OBS-LATENCY, OBS-OUTCOME, OBS-TAGS, OBS-DASHBOARD, OBS-README, OBS-DASHBOARD-AFTER-DEPLOY: metrics and dashboard rules | `observability.md`, cross-references in `delivery.md` and `documentation.md` | engineering judgment | 1.4.8 change list | maintainer direction, not a measured finding; no behavioural A/B; structural validation only |
 
+## Version 1.4.9 additions
+
+| Item | Added | Evidence label | Source | Limitation |
+|---|---|---|---|---|
+| PARTNER-MODE, PARTNER-PUSHBACK, PARTNER-CHECKPOINT, PARTNER-LEDGER, PARTNER-FOLD, PARTNER-AUDIT: opt-in partner mode | `references/partner.md` and its trigger row in `SKILL.md` | operating experience (maintainer's own sessions, not reproducible here); engineering judgment for activation and composition | maintainer direction after a self-audit of one multi-agent session found these misses: a design agent delivering finished changes where writers were meant to write, no independent review before commit, a generated artifact not rebuilt each iteration, a ticket per finding, outward text posted without a shown draft, gates not re-run after the final rebase, too many parallel heavy processes, and jargon with long silences | single maintainer, single session; no counts; no behavioural A/B; structural validation only |
+| validator caps and rule-ID resolution for partner.md | `scripts/validate_skill.py` | engineering judgment | 1.4.9 change list | structural validation only |
+
 ## Reproducing this
 
 For the original PR corpora, these read-only API calls acquire source records. They do not reproduce the historical snapshot, the regex classification, session reports, or commit-history aggregates by themselves:
