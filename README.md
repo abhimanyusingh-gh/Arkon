@@ -57,6 +57,10 @@ For teams, this managed settings snippet installs craft and keeps it updated on 
 - **Mechanical checks.** Bundled scripts flag deleted tests, added skips and empty catch blocks, and discover a project's bindings with a confidence level per field.
 - **Recorded provenance.** Every rule's source and limits are documented. The skill does not claim a measured defect reduction.
 
+## Partner mode (optional)
+
+Partner mode is an optional working style in which the agent and the user act as partners. It is not a softer mode: the agent holds the user's input to the same standard as its own work. When a request, data or decision is wrong, the agent resists firmly with evidence and raises it again only if new evidence appears or the risk grows. If the user still decides otherwise within scope, the agent follows the decision openly and records the disagreement. It never quietly complies with something it knows is wrong, and never weakens a gate, test or claim to please. The agent also gives short status checkpoints, records misses by either side in a ledger kept where the user approves, folds each lesson into a rule (tightening an existing one where possible), and answers "did this follow the rules?" with an honest self-audit on request. Partner mode is off by default. Turn it on by saying "partner mode" or by setting it in the user or project instruction file; turn it off by saying "partner mode off". The mode adds duties, never overrides craft's invariants and grants no permissions. A user can adjust its process duties (checkpoints, ledger format, voice), never craft's invariants or its honesty duties. Details: [partner.md](skills/craft/references/partner.md).
+
 ## License
 
 MIT
