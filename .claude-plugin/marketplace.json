@@ -1,6 +1,6 @@
 {
   "name": "Arkon",
-  "description": "Engineering skills for Claude Code, distilled from production codebases and published with the review-finding data behind each rule.",
+  "description": "Claude Code skills from the Arkon repository: craft for engineering work, with the review-finding data behind each rule, and career for a careful, user-approved job search.",
   "owner": {
     "name": "abhimanyusingh-gh",
     "url": "https://github.com/abhimanyusingh-gh"
@@ -21,6 +21,24 @@
         "multi-tenancy",
         "pull-requests",
         "code-quality"
+      ],
+      "author": {
+        "name": "abhimanyusingh-gh"
+      }
+    },
+    {
+      "name": "career",
+      "source": "./plugins/career",
+      "description": "Run a careful job search with an agent: score roles against stated preferences, deduplicate against one tracker, prefill applications and stop before submit, and draft outreach for the user to approve.",
+      "homepage": "https://github.com/abhimanyusingh-gh/Arkon",
+      "repository": "https://github.com/abhimanyusingh-gh/Arkon",
+      "license": "MIT",
+      "keywords": [
+        "job-search",
+        "applications",
+        "cover-letter",
+        "outreach",
+        "career"
       ],
       "author": {
         "name": "abhimanyusingh-gh"

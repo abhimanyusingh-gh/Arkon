@@ -27,6 +27,14 @@ CI runs them on Python 3.11 and 3.14. Report the actual output in the pull reque
 
 Helpers are Python 3.11+, standard library only, with tests in `tests/` that use temporary directories or repositories. Scripts must not make network calls unless that is their purpose (the update reminder) and must never block a session.
 
+## The career plugin
+
+- Files live under `plugins/career/`; the root `skills/` folder holds only craft.
+- Define `CAREER-*` rule IDs once, and cite only career IDs from career files. Craft must not cite them.
+- Caps are 90 lines for career's `SKILL.md` and 80 lines per reference; `tests/test_career.py` checks them.
+- Runtime text holds no personal data, real company, place or salary figure; examples use placeholders such as Country A and Company X.
+- Bump `version` in `plugins/career/.claude-plugin/plugin.json` for a career change. That does not publish a release; release tags follow craft.
+
 ## Commits and versions
 
 Write commit subjects that describe the diff. Bump `version` in `.claude-plugin/plugin.json` and `pyproject.toml` together; merging a new version to `main` publishes a GitHub release.

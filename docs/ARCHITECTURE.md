@@ -1,6 +1,6 @@
 # Architecture
 
-Arkon is a Claude Code plugin marketplace with one plugin, `craft`. The repository root is the plugin root, so Claude Code's standard layout decides where the skill and hooks live.
+Arkon is a Claude Code plugin marketplace with two plugins: `craft` (repository root) and `career` (`plugins/career/`). The repository root is craft's plugin root, so Claude Code's standard layout decides where the skill and hooks live.
 
 ## Repository layout
 
@@ -11,6 +11,7 @@ Arkon/
 │   ├── SKILL.md           entry point: invariants, workflow, evidence card, routing table
 │   ├── references/        one guide per boundary, loaded on demand
 │   └── scripts/           stdlib helpers the skill and users run
+├── plugins/career/        the career plugin, separate from craft (own plugin.json, skill, references)
 ├── hooks/hooks.json       SessionStart hook: update reminder (standard plugin location)
 ├── scripts/               maintainer and hook scripts: validate_skill.py, check_skill_version.py
 ├── tests/                 unittest suite run in CI
@@ -48,4 +49,6 @@ flowchart LR
     Merge --> Release["release.yml: tag and GitHub release when plugin.json has a new version"]
 ```
 
-`scripts/validate_skill.py` checks frontmatter, routing (every reference has a trigger and every trigger resolves), Markdown links and fences, JSON examples, Python syntax, reference line caps, rule-ID resolution in the verification and review tables, and the plugin manifests. It cannot judge whether guidance is correct; that needs review and the [evaluation protocol](evaluation.md).
+`scripts/validate_skill.py` checks frontmatter, routing (every reference has a trigger and every trigger resolves), Markdown links and fences, JSON examples, Python syntax, reference line caps, rule-ID resolution in the verification and review tables, and the plugin manifests. For career it also checks routing, the 90- and 80-line caps, that every cited ID is defined once inside career with the CAREER- prefix, and that the career manifest and marketplace entry agree; it fails if root skills/ holds anything but craft. It cannot judge whether guidance is correct; that needs review and the [evaluation protocol](evaluation.md).
+
+Release tags follow craft's version in the root `plugin.json`. Career's version lives in its own `plugins/career/.claude-plugin/plugin.json` and does not create a release by itself.

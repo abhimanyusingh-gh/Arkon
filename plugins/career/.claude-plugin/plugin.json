@@ -1,0 +1,19 @@
+{
+  "name": "career",
+  "displayName": "Career",
+  "version": "0.1.0",
+  "description": "Run a careful job search with an agent: score roles against stated preferences, deduplicate against one tracker, prefill applications and stop before submit, and draft outreach for the user to approve.",
+  "homepage": "https://github.com/abhimanyusingh-gh/Arkon",
+  "repository": "https://github.com/abhimanyusingh-gh/Arkon",
+  "license": "MIT",
+  "keywords": [
+    "job-search",
+    "applications",
+    "cover-letter",
+    "outreach",
+    "career"
+  ],
+  "author": {
+    "name": "abhimanyusingh-gh"
+  }
+}
